@@ -1,0 +1,6 @@
+build/*
+!build/sin.inc
+consolame.bin
+out/
+__pycache__/
+*.elf
