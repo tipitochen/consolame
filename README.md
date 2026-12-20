@@ -13,7 +13,7 @@ Es Navidad y una consola está sola, triste, sin que nadie la prenda. Suena el t
 
 ## Descargar y jugar
 
-La ROM está en la sección **[Releases](../../releases)** (`consolame.bin`).
+La ROM está en **[`rom/consolame.bin`](rom/consolame.bin)** y en la sección **[Releases](../../releases)**.
 
 - **Consola real:** funciona en una **SEGA Mega Drive / Genesis** (NTSC o PAL) con un cartucho flash o everdrive. Ocupa **4 MB (32 Mbit)**; el juego usa unos 2,1 MB.
 - **Emuladores:** Genesis Plus GX, BlastEm, Kega Fusion, RetroArch, etc.
